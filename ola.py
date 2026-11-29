@@ -1,0 +1,1 @@
+print("Olá, GitHub! Meu primeiro código em Python funcionando!")
